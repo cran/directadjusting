@@ -6,11 +6,18 @@
 \alias{directadjusting-package}
 \title{directadjusting: Directly Adjusted Estimates}
 \description{
-Compute estimates and confidence intervals of weighted averages quickly and easily. Weighted averages are computed using data.table for speed. Confidence intervals are approximated using the delta method with either using known formulae or via algorithmic or numerical integration.
+Compute estimates and confidence intervals of weighted averages quickly and easily. Weighted averages are computed using data.table for speed. Confidence intervals are approximated using the delta method with either using known formulae or via algorithmic or numerical derivation.
 
 \href{https://github.com/FinnishCancerRegistry/directadjusting/actions/workflows/R-CMD-check.yaml}{\if{html}{\figure{https://github.com/FinnishCancerRegistry/directadjusting/actions/workflows/R-CMD-check.yaml/badge.svg}}}
 }
 \section{Recommended installation}{
+You can install this R package from CRAN.
+
+\if{html}{\out{<div class="sourceCode r">}}\preformatted{install.packages("directadjusting")
+}\if{html}{\out{</div>}}
+
+Alternatively this installs the latest release.
+
 \if{html}{\out{<div class="sourceCode r">}}\preformatted{devtools::install_github(
   "FinnishCancerRegistry/directadjusting@release"
 )
@@ -68,6 +75,24 @@ print(my_adj_stats)
 }
 
 \section{News}{
+
+\subsection{News for version 0.7.0}{
+\subsection{directadjusting::directly_adjusted_estimates}{
+
+\code{directadjusting::directly_adjusted_estimates} argument \code{adjust_col_nms} is
+now automatically
+determined based on \code{weights} if \code{weights} is a \code{data.frame} /
+\code{data.table}.
+}
+
+\subsection{directadjusting::directly_adjusted_estimates}{
+
+\code{directadjusting::directly_adjusted_estimates} can now handle \code{weights}
+\code{data.table} with more than one column containing weights, e.g.
+\code{weight_europe}, \code{weight_world}.
+}
+
+}
 
 \subsection{News for version 0.6.1}{
 \subsection{directadjusting}{
@@ -133,13 +158,18 @@ Remove deprecated \code{directadjusting::direct_adjusted_estimates}. Use
 \seealso{
 Useful links:
 \itemize{
-  \item \url{https://github.com/FinnishCancerRegistry/directadjusting/}
+  \item \url{https://github.com/FinnishCancerRegistry/directadjusting}
   \item Report bugs at \url{https://github.com/FinnishCancerRegistry/directadjusting/issues}
 }
 
 }
 \author{
 \strong{Maintainer}: Joonas Miettinen \email{joonas.miettinen@cancer.fi} (\href{https://orcid.org/0000-0001-8624-6754}{ORCID})
+
+Authors:
+\itemize{
+  \item Joonas Miettinen \email{joonas.miettinen@cancer.fi} (\href{https://orcid.org/0000-0001-8624-6754}{ORCID})
+}
 
 }
 \keyword{internal}

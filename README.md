@@ -4,13 +4,21 @@
 # Package `directadjusting`
 
 
-Compute estimates and confidence intervals of weighted averages quickly and easily. Weighted averages are computed using data.table for speed. Confidence intervals are approximated using the delta method with either using known formulae or via algorithmic or numerical integration.
+Compute estimates and confidence intervals of weighted averages quickly and easily. Weighted averages are computed using data.table for speed. Confidence intervals are approximated using the delta method with either using known formulae or via algorithmic or numerical derivation.
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/FinnishCancerRegistry/directadjusting/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/FinnishCancerRegistry/directadjusting/actions/workflows/R-CMD-check.yaml)
 <!-- badges: end -->
 
 # Recommended installation
+
+You can install this R package from CRAN.
+
+```r
+install.packages("directadjusting")
+```
+
+Alternatively this installs the latest release.
 
 ```r
 devtools::install_github(
